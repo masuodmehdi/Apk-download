@@ -1,4 +1,4 @@
-📡 fetched at 2026-12-07 15:58:46
+📡 fetched at 2026-12-08 04:50:52
 ==================================================
 
 vless://daf65e17-1ed5-42be-a34d-20a156ddedbc@77.110.101.97:56834?security=none&encryption=none&headerType=none&type=tcp#%40Begoo_VPN%20%C2%B2%E2%81%B9%E2%81%B5
