@@ -1,4 +1,4 @@
-📡 fetched at 2026-12-21 00:52:16
+📡 fetched at 2026-12-21 06:42:14
 ==================================================
 
 nl-ams.prod.surfshark.comsurfshark_openvpn_tcp.ovpn
