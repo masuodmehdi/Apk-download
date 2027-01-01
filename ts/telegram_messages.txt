@@ -1,17 +1,5 @@
-📡 fetched at 2027-01-01 09:59:01
+📡 fetched at 2027-01-01 17:58:45
 ==================================================
-
-tg://proxy?port=8443&secret=ee89c6e505e20a156d0a4e0067054fb4567777772e636c6f7564666c6172652e636f6d&server=188.40.209.85
-
----
-
-vless://5ab065b0-2c7a-45a0-829d-9af9af7d8e05@152.53.120.90:50955?security=none&encryption=none&headerType=none&type=tcp#%40Begoo_VPN%20%C2%B3%E2%81%B0%C2%B9
-
----
-
-vless://5980f1e1-970c-43b9-b3e8-a8ddd70ceadc@158.220.95.242:443?security=reality&encryption=none&pbk=PCm0k-SvNd00cgNuqqnbCzmwVZd5vkgX2ZLk2_qngRs&headerType=none&fp=chrome&spx=%2F97e87bd21631e30&type=tcp&flow=xtls-rprx-vision&sni=www.samsung.com&sid=b60a93#%40Begoo_VPN%20%C2%B3%E2%81%B0%C2%B2
-
----
 
 vless://51a6ab93-e805-4b8b-89d1-d3ab85a118ce@54.36.102.152:2083?path=%2Fvless-kulo&security=none&encryption=none&type=ws#%40Begoo_VPN%20%C2%B3%E2%81%B0%C2%B3
 
@@ -78,3 +66,23 @@ Express VPN🔴براتون کار میکنه؟اگه کار میکنه داخل
 ---
 
 بجای کانفیگ رایگان داخل کانال سعی میکنیم اکانت برنامه های مختلف رو بزارم براتون🔴ExpressVPNاپدیت جدید داده و پروتکل ikev2 رو فعلا برای آیفون اورده که اکثر سرور ها پرسرعت وصل میشن میتونید استفاده کنید
+
+---
+
+📢توضیحات مهم درباره قطعی کانفیگ‌ها و مشکلات اخیر  ما کاملاً در جریان هستیم که کانفیگ‌های خریداری‌شده از ربات طی دو ماه اخیر از دسترس خارج شدن و طبیعتاً خیلی از شما بابت این موضوع ناراضی هستید.  خیلی از دوستان می‌پرسن چطور در زمان جنگ، با وجود قطعی گسترده…
+
+---
+
+تا امروز همه شماره کارت بفرستناز فردا یکی یکی واریز میکنیم براتونمیتونید بجای پول اکانت EXPRESS VPN🔴هم بگیرید (اگه آیفون هستید به شدت پیشنهاد میکنم)
+
+---
+
+🔴ExpressVPN🔴Email:waseem.jeenah@gmail.comPassword:Liverpool0308!ExpireDate: 2027-07-19-------------------------------------------------------Email:Oscarmaxwell03@gmail.comPassword:Tooshy0904!ExpireDate: 2029-01-29-------------------------------------------------------Email:figueredocate@gmail.comPassword:Becasa.1964ExpireDate: 2027-07-15-------------------------------------------------------Email:wmgoh8@gmail.comPassword:2Zfqmhfe#ExpireDate: 2027-06-04-------------------------------------------------------Email:Dwm214@gmail.comPassword:SchoolPa$$2ExpireDate: 2027-11-30-------------------------------------------------------Email:s.ngo82@gmail.comPassword:Lg401156!@ExpireDate: 2027-05-29-------------------------------------------------------لینک های دانلود👇🤖Android (Direct APK)▶️Android (Google Play)🍎iPhone & iPad (App Store)💻Windowsروی آیفون پروتکل بزارید روی Ikev2💧@Begoo_VPN
+
+---
+
+🔴ExpressVPN🔴Email: waseem.jeenah@gmail.com  Password: Liverpool0308!  ExpireDate: 2027-07-19  -------------------------------------------------------  Email: Oscarmaxwell03@gmail.com  Password: Tooshy0904!  ExpireDate: 2029-01-29  -------------------…
+
+---
+
+چندتا اکانت جدید و لینک های دانلود هم گذاشتیم براتونتوجه کنید آیفونیا پروتکل بزارن روی Ikev2 اکثر سرورا با سرعت بالا وصل میشناندرویدیا فعلا این پروتکل براشون نیومده و فقط برای تعداد کمی از افراد Express VPN وصل میشه
