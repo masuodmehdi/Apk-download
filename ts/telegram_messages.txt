@@ -1,4 +1,4 @@
-📡 fetched at 2027-01-01 23:17:47
+📡 fetched at 2027-01-02 03:34:50
 ==================================================
 
 vless://42dfe11d-d01a-455d-b0e9-77abd02af7cb@104.18.8.111:8443?path=%2F&security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&host=cf.opstk.ir&fp=randomized&type=ws&allowInsecure=0&sni=cf.opstk.ir#%40Begoo_VPN%20%C2%B3%E2%81%B0%E2%81%B6
